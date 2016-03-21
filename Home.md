@@ -49,4 +49,5 @@
 * [100 的 Android 开源库](https://github.com/Freelander/Android_Data/blob/master/Android-Librarys-Top-100.md)
 * [干货集中营【开源App】](http://gank.io/download)
 
-
+# **Android 求伯乐**
+* [Android 全国职位列表](https://github.com/rengwuxian/android-jobs)
